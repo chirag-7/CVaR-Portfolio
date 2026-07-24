@@ -1,15 +1,9 @@
 # CVaR-Portfolio
 Conditional value-at-risk (CVaR) Portfolio Optimization in High Dimensions.
 
-
-
-
-
-
-
 ## Scripts
 
-Our algothim is implemented in `opt_algo.py`; `utils.py` contains utils functions.
+The algothim is implemented in `opt_algo.py`; `utils.py` contains utils functions.
 
 - Estimation error bound: `estimation_err.py`
 - Simulation: `run_simu.py` which requires a sample covariance matrix `Sigma.npy`.
